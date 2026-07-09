@@ -22,7 +22,7 @@ Empieza por el README canónico si necesitas la descripción inglesa más actual
 
 |Área | Detalle|
 |--- | ---|
-|Estado | Public repository: ucsahinn/myvuln|
+|Estado | Public repository: vaultekbilisim/myvuln|
 |Fuente de verdad | [README canónico en inglés](README.md)|
 |Usuarios | Security teams evaluating MyVuln publicly.; Developers checking API v1 documentation.|
 |Validación | Public docs links resolve.; No private endpoints, customer data, tokens or raw findings are exposed.|

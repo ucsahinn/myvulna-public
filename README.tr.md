@@ -22,7 +22,7 @@ En güncel İngilizce anlatım için kanonik README ile başlayın. Aynı operas
 
 |Alan | Detay|
 |--- | ---|
-|Durum | Public repository: ucsahinn/myvuln|
+|Durum | Public repository: vaultekbilisim/myvuln|
 |Doğru kaynak | [Kanonik İngilizce README](README.md)|
 |Kullanıcılar | Security teams evaluating MyVuln publicly.; Developers checking API v1 documentation.|
 |Doğrulama | Public docs links resolve.; No private endpoints, customer data, tokens or raw findings are exposed.|
